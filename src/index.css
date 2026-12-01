@@ -1,0 +1,145 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #dceaff;
+}
+
+.contenedor {
+    width: 95%;
+    margin: auto;
+}
+
+header {
+    background-color: #b9d9ff;
+    text-align: center;
+    padding: 15px;
+}
+
+header h1 {
+    color: #b51220;
+}
+
+nav {
+    background-color: #12632e;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #c71927;
+    padding: 10px;
+}
+
+.cuerpo {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    min-height: 400px;
+}
+
+main {
+    background-color: white;
+    flex: 3;
+    padding: 20px;
+    text-align: center;
+}
+
+aside {
+    background-color: white;
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+}
+
+footer {
+    background-color: #b9d9ff;
+    text-align: center;
+    padding: 12px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.portada {
+    width: 85%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #edf3ff;
+    border: 1px solid #aaa;
+    border-radius: 12px;
+    padding: 15px;
+    width: 230px;
+    margin: 10px;
+}
+
+.carousel img {
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.actividad {
+    background-color: #edf3ff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.actividad button {
+    background-color: #12632e;
+    color: white;
+    padding: 12px 20px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.actividad button:last-child {
+    background-color: #c71927;
+}
+
+@media (max-width: 650px) {
+    .cuerpo {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
